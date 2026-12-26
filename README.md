@@ -7,7 +7,7 @@
   Images, documents, spreadsheets, audio, video and archives. One portable exe, no admin rights, nothing leaves your PC.
 </p>
 <p align="center">
-  <a href="https://github.com/LightSuite/LightConvert/releases/latest"><img src="https://img.shields.io/github/v/release/LightSuite/LightConvert?style=for-the-badge&logo=github&label=release&color=2ea44f" alt="Latest release"></a>
+  <a href="https://github.com/j0KZ/LightConvert/releases/latest"><img src="https://img.shields.io/github/v/release/j0KZ/LightConvert?style=for-the-badge&logo=github&label=release&color=2ea44f" alt="Latest release"></a>
   <a href="#building"><img src="https://img.shields.io/badge/Windows-10%2022H2%20%7C%2011%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 22H2 and Windows 11 x64"></a>
   <a href="#building"><img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17"></a>
   <a href="#building"><img src="https://img.shields.io/badge/Framework-Win32-24292F?style=for-the-badge" alt="Win32"></a>
@@ -98,7 +98,7 @@ The window opens in about 35 ms. While it waits it uses 3 MB of memory and no pr
 
 ## Download
 
-From [Releases](https://github.com/LightSuite/LightConvert/releases/latest):
+From [Releases](https://github.com/j0KZ/LightConvert/releases/latest):
 
 - `LightConvert-v*-win64-setup.exe` installs for the current user, without administrator rights, in `%LOCALAPPDATA%\Programs\LightConvert`. Remove it from Windows Settings > Apps.
 - `LightConvert-v*-win64.zip` is portable: unzip it and run `LightConvert.exe`.
